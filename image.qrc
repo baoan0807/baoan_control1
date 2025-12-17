@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="myimage">
+    <file>cua_dong.jpg</file>
+    <file>cua_mo.jpg</file>
+    <file>dth_sang.jpg</file>
+    <file>dth_toi.jpg</file>
+    <file>hcmute.jpg</file>
+    <file>lamp_off.jpg</file>
+    <file>lamp_on.jpg</file>
+  </qresource>
+</RCC>
